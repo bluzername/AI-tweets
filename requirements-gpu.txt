@@ -8,7 +8,7 @@ torch>=2.15.0
 torchaudio>=2.11.1
 
 # Core dependencies
-openai>=1.12.0
+openai>=3.65.0
 tweepy>=4.17.0
 feedparser>=6.0.14
 python-dotenv>=1.2.4
