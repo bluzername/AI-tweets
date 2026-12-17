@@ -5,7 +5,7 @@ feedparser>=6.0.14
 python-dotenv>=1.2.4
 requests>=2.34.2
 tenacity>=9.2.1
-youtube-transcript-api>=0.6.2
+youtube-transcript-api>=1.2.6
 rich>=15.0.0
 
 # Viral content machine dependencies
