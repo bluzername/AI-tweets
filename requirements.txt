@@ -1,5 +1,5 @@
 # Core dependencies
-openai>=3.74.1
+openai>=3.76.1
 tweepy>=4.17.0
 feedparser>=6.0.14
 python-dotenv>=1.2.5
